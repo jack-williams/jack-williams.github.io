@@ -1,25 +1,31 @@
-.navbar-light .navbar-nav .nav-link:hover {
-    color: #1A5276;
+body {
+    background: #F5F7FA;
+    color: #253342;
 }
 
 a {
-    color: #1A5276;
+    color: #176598;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
 }
 
 a:hover {
-    color: #2980B9;
+    color: #0C466D;
+    text-decoration-thickness: 2px;
 }
 
-.card-title {
-
+a:focus-visible {
+    outline: 2px solid #176598;
+    outline-offset: 3px;
 }
 
 .main-content-panel {
     background: white;
-    border-left: solid thick #1A5276;
-    border-top: none;
-    border-bottom: none;
-    border-right: none
+    border-left: 2px solid #87A9C1;
+    max-width: 960px;
+    box-sizing: content-box;
+    width: auto;
+    padding: clamp(1rem, 4vw, 3rem);
 }
 
 .fill {
@@ -30,18 +36,61 @@ html, body {
     height: 100%;
 }
 
-.plain-link {
-    text-decoration: none;
-    color: black;
+header {
+    margin-bottom: 1rem;
 }
 
-.plain-link:hover {
-    text-decoration: none;
-    color: black;
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.25rem;
+}
+
+nav a, header a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+#pubs {
+    margin-top: 2rem;
+    scroll-margin-top: 1rem;
+}
+
+#pubs h3 {
+    margin: 1.75rem 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid #DFE8EF;
+    color: #49677E;
+    font-size: 1.25rem;
+}
+
+article {
+    margin-bottom: 1.5rem;
+}
+
+article h4 {
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 0.25rem;
+}
+
+article p {
+    margin-bottom: 0.25rem;
+}
+
+article footer {
+    color: #586B7C;
+    font-size: 0.9rem;
+}
+
+article footer a {
+    margin-left: 0.75rem;
 }
 
 .main-colour {
-    color: #1A5276; 
+    color: #193B56;
 }
 
 

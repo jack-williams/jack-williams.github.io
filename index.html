@@ -1,187 +1,226 @@
-<html>
-  <link rel="stylesheet" href="./css/bootstrap.min.css" >
-  <link rel="stylesheet" href="./css/custom.css" >
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="./css/bootstrap.min.css" >
+    <link rel="stylesheet" href="./css/custom.css" >
 
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <header>
     <title>Jack Williams</title>
-  </header>
-  
-  <body class="fill" style="background: #F4F6F6;">
-    <div class="container main-content-panel fill">
+  </head>
 
-      <div class="card-body">
-        <h3 class="card-title"><a style="text-decoration: none;" class="main-colour"  href=".">Jack Williams</a></h3>
-      </div>
-      
-      <div  id="about">
-        <div class="card-body">
-          <p>
-            I am a Senior Researcher at Microsoft Research working on generative AI applications for code and data. I frequently collaborate with the Excel team, most recently on Copilot.
-          </p>
+  <body class="fill">
+    <main class="container main-content-panel fill">
 
-          <p>I developed the <a target="_blank" href="https://techcommunity.microsoft.com/blog/excelblog/copilot-in-excel-excel-chat-helper/4293950">Excel Chat Helper</a> for Excel Copilot 
-            as well as working on program synthesis for <a target="_blank" href="https://techcommunity.microsoft.com/t5/excel-blog/copilot-in-excel-working-with-columns-amp-formulas/ba-p/4170181">formula generation</a>.
-          </p> 
-          
-          <p>
-            I led the development of <a target="_blank" href="https://aka.ms/excel-labs">Excel Labs</a>, a collaboration with the Excel team to release experimental functionality. Through Excel Labs, we developed the <a target="_blank" href="https://techcommunity.microsoft.com/t5/excel-blog/introducing-the-python-editor-from-excel-labs/ba-p/3928986">Python Editor</a>
-            which is now <a target="_blank" href="https://techcommunity.microsoft.com/blog/excelblog/python-editor---now-available/4292184">integrated</a> directly into the product.
-          </p>
-            
-          <p>
-            During my research internship I helped design and build <a target="_blank" href="https://www.microsoft.com/en-us/garage/wall-of-fame/calc-ts-in-excel-for-the-web/">Calc.ts</a>, the calc engine used by Excel for the web.
-          </p>
-          
-          <p>
-            My PhD was at the University of
-            Edinburgh working with
-            <a class="plain-link" target="_blank"
-               href="https://homepages.inf.ed.ac.uk/wadler">Philip
-              Wadler</a>
-            on contract semantics and gradual typing.
-          </p>
+      <header>
+        <h1 class="main-colour">Jack Williams</h1>
+        <a href="#pubs">Publications</a>
+      </header>
 
-          <p>
-            <span class="main-colour font-weight-bold">Email:</span>
-            jw ~at~ jackw ~dot~ io
-          </p>
-          <p>
-            <span class="main-colour font-weight-bold">Profiles:</span>
-            <a class="" href="https://scholar.google.com/citations?hl=en&user=bSevidEAAAAJ&view_op=list_works">google scholar</a>
-            <a class="" href="https://github.com/jack-williams">github</a>
-            <a class="" href="https://www.linkedin.com/in/jack-williams-6a064333/">linkedin</a>
-            <a class="" href="https://www.microsoft.com/en-us/research/people/johnwilliams/">microsoft research</a>
-          </p>
-        </div>
+      <div id="about">
+        <p>
+          I am a Senior Researcher at Microsoft Research working on generative AI applications for code and data. I frequently collaborate with the Excel team, most recently on Copilot.
+        </p>
+
+        <p>I developed the <a target="_blank" href="https://techcommunity.microsoft.com/blog/excelblog/copilot-in-excel-excel-chat-helper/4293950">Excel Chat Helper</a> for Excel Copilot
+          as well as working on program synthesis for <a target="_blank" href="https://techcommunity.microsoft.com/t5/excel-blog/copilot-in-excel-working-with-columns-amp-formulas/ba-p/4170181">formula generation</a>.
+        </p>
+
+        <p>
+          I led the development of <a target="_blank" href="https://aka.ms/excel-labs">Excel Labs</a>, a collaboration with the Excel team to release experimental functionality. Through Excel Labs, we developed the <a target="_blank" href="https://techcommunity.microsoft.com/t5/excel-blog/introducing-the-python-editor-from-excel-labs/ba-p/3928986">Python Editor</a>
+          which is now <a target="_blank" href="https://techcommunity.microsoft.com/blog/excelblog/python-editor---now-available/4292184">integrated</a> directly into the product.
+        </p>
+
+        <p>
+          During my research internship I helped design and build <a target="_blank" href="https://www.microsoft.com/en-us/garage/wall-of-fame/calc-ts-in-excel-for-the-web/">Calc.ts</a>, the calc engine used by Excel for the web.
+        </p>
+
+        <p>
+          My PhD was at the University of
+          Edinburgh working with
+          <a target="_blank"
+             href="https://homepages.inf.ed.ac.uk/wadler">Philip
+            Wadler</a>
+          on contract semantics and gradual typing.
+        </p>
+
+        <p>
+          <span class="main-colour font-weight-bold">Email:</span>
+          jw ~at~ jackw ~dot~ io
+        </p>
+        <nav aria-label="Profiles">
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=bSevidEAAAAJ&amp;view_op=list_works">Google Scholar</a>
+          <a href="https://github.com/jack-williams">GitHub</a>
+          <a href="https://www.linkedin.com/in/jack-williams-6a064333/">LinkedIn</a>
+          <a href="https://www.microsoft.com/en-us/research/people/johnwilliams/">Microsoft Research</a>
+        </nav>
       </div>
 
-      <div id="pubs">
-        <div class="card-body">
-          <h5 class="main-colour card-title">Publications</h5>
+      <section id="pubs" tabindex="-1">
+        <h2 class="main-colour">Publications</h2>
 
-          <span class="font-weight-bold">Unlocking SLM Potential for Data Analysis Code Generation via Non-Parametric Knowledge Distillation (NeurIPS 2025, to appear)</span>
+        <h3>2027</h3>
+        <article>
+          <h4><a href="https://openreview.net/forum?id=Mj6Wz4S1Sm">When Interfaces Speak: Data-Aware Generative UI Harness for Active Interaction</a></h4>
+          <p>Xiaolong Li, Xiaohan Xu, Jinyang Li, Xinnuo Xu, Ge Qu, Nan Huo, Jack Williams, and Reynold Cheng</p>
+          <footer>ICLR 2027, to appear <a href="https://arxiv.org/pdf/2610.11123">arXiv PDF</a></footer>
+        </article>
+
+        <h3>2026</h3>
+        <article>
+          <h4><a href="https://arxiv.org/abs/2610.19292">Whose turn is it? Context-guided model routing for stateful agents</a></h4>
+          <p>Anikesh Parashar, Avik Dutta, Vashu Chauhan, Sumit Gulwani, Priyanshu Gupta, Hosein Hasanbeig, Vu Le, Ashish Tiwari, and Jack Williams</p>
+          <footer>arXiv 2026 <a href="https://arxiv.org/pdf/2610.19292">PDF</a></footer>
+        </article>
+
+        <h3>2025</h3>
+        <article>
+          <h4><a href="https://doi.org/10.52202/085713-3903">Unlocking SLM Potential for Data Analysis Code Generation via Non-Parametric Knowledge Distillation</a></h4>
           <p>Jinyang Li, Jack Williams, Nick McKenna, Arian Askari, Nicholas Wilson, and Reynold Cheng</p>
+          <footer>NeurIPS 2025 <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/a9d419ef12fb34105424fa3166716139-Paper-Conference.pdf">PDF</a></footer>
+        </article>
 
-          <span class="font-weight-bold">Dynamic Prompt Middleware: Contextual Prompt Refinement Controls for Comprehension Tasks (CHIWORK 2025)</span>
-          <p>Ian Drosos, Jack Williams, Advait Sarkar, Nicholas Wilson, Sean Rintel, and Payod Panda</br>
-             <a target="_blank" href="https://dl.acm.org/doi/full/10.1145/3729176.3729203">ACM</a>
-          </p>
-           
-          
-          <span class="font-weight-bold">Improving Steering and Verification in AI-Assisted Data Analysis with Interactive Task Decomposition (UIST 2024)</span>
-          <p>Majeed Kazemitabaar, Jack Williams, Ian Drosos, Tovi Grossman, Austin Z. Henley, Carina Negreanu, Advait Sarkar</br>
-             <a target="_blank" href="https://doi.org/10.1145/3654777.3676345">ACM</a>
-          </p>
+        <article>
+          <h4><a href="https://dl.acm.org/doi/full/10.1145/3729176.3729203">Dynamic Prompt Middleware: Contextual Prompt Refinement Controls for Comprehension Tasks</a></h4>
+          <p>Ian Drosos, Jack Williams, Advait Sarkar, Nicholas Wilson, Sean Rintel, and Payod Panda</p>
+          <footer>CHIWORK 2025 <a href="https://arxiv.org/pdf/2412.02357">arXiv PDF</a></footer>
+        </article>
 
-          <span class="font-weight-bold">Solving Data-centric Tasks using Large Language Models (NAACL Findings 2024)</span>
-          <p>Shraddha Barke, Christian Poelitz, Carina Suzana Negreanu, Benjamin Zorn, José Cambronero, Andrew D Gordon, Vu Le, Elnaz Nouri, Nadia Polikarpova, Advait Sarkar, Brian Slininger, Neil Toronto, Jack Williams</br>
-             <a target="_blank" href="https://arxiv.org/abs/2402.11734">arXiv</a>
-          </p>
-          
-          <span class="font-weight-bold">ColDeco: An End User Spreadsheet Inspection Tool for AI-Generated Code (VL/HCC 2023)</span>
-          <p>Kasra Ferdowsi, Jack Williams, Ian Drosos, Andrew D. Gordon, Carina Negreanu, Nadia Polikarpova, Advait Sarkar, and Ben Zorn</br>
-             <a target="_blank" href="https://www.microsoft.com/en-us/research/publication/coldeco-an-end-user-spreadsheet-inspection-tool-for-ai-generated-code/">MSR</a>
-          </p>
+        <article>
+          <h4><a href="https://arxiv.org/abs/2503.18760">Synthetic Function Demonstrations Improve Generation in Low-Resource Programming Languages</a></h4>
+          <p>Nick McKenna, Xinnuo Xu, Jack Williams, Nick Wilson, Benjamin Van Durme, and Christian Poelitz</p>
+          <footer>arXiv 2025 <a href="https://arxiv.org/pdf/2503.18760">PDF</a></footer>
+        </article>
 
-          <span class="font-weight-bold">FxD: a functional debugger for dysfunctional spreadsheets (VL/HCC 2023, Honorable Mention)</span>
-          <p>Ian Drosos, Nicholas Wilson, Andrew D. Gordon, Sruti Srinivasa Ragavan, and Jack Williams</br>
-              <a target="_blank" href="https://www.microsoft.com/en-us/research/publication/fxd-a-functional-debugger-for-dysfunctional-spreadsheets/">MSR</a>
-          </p>
-          
-          <span class="font-weight-bold">"What It Wants Me To Say": Bridging the Abstraction Gap Between End-User Programmers and Code-Generating Large Language Models (CHI 2023, Honorable Mention)</span>
-          <p>Michael Xieyang Liu, Advait Sarkar, Carina Negreanu, Ben Zorn, Jack Williams, Neil Toronto, and Andrew D. Gordon</br>
-            <a target="_blank" href="https://doi.org/10.1145/3544548.3580817">ACM</a>
-          </p>
-          
-          <span class="font-weight-bold">Where-Provenance for Bidirectional Editing in Spreadsheets (COLA 2022, VL/HCC special issue)</span>
-          <p>Jack Williams and Andrew D. Gordon</br>
-            <a target="_blank" href="https://doi.org/10.1016/j.cola.2022.101155">Elsevier</a>
-          </p>
-      
-          <span class="font-weight-bold">End-user encounters with lambda abstraction in spreadsheets: Apollo's bow or Achilles' heel?  (VL/HCC 2022)</span>
-          <p>Advait Sarkar, Sruti Srinivasa Ragavan, Jack Williams, and Andrew D. Gordon</br>
-            <a target="_blank" href="https://doi.org/10.1109/VL/HCC53370.2022.9833131">IEEE</a>
-          </p>
-      
-          <span class="font-weight-bold">LinkingPark: An automatic semantic table interpretation system (Journal of Web Semantics 2022)</span>
-          <p>Shuang Chen, Alperen Karaoglu, Carina Negreanu, Tingting Ma, Jin-Ge Yao, Jack Williams, Feng Jiang, Andy Gordon, and Chin-Yew Lin</br>
-            <a target="_blank" href="https://doi.org/10.1016/j.websem.2022.100733">Elsevier</a>
-          </p>
-      
-          <span class="font-weight-bold">Rows from Many Sources: Enriching row completions from Wikidata with a pre-trained Language Model (TheWebConf 2022)</span>
-          <p>Carina Negreanu, Alperen Karaoglu, Jack Williams, Shuang Chen, Daniel Fabian, Andrew Gordon, and Chin-Yew Lin</br>
-            <a target="_blank" href="https://doi.org/10.1145/3487553.3524923">ACM</a>
-          </p>
-      
-          <span class="font-weight-bold">Where-Provenance for Bidirectional Editing in Spreadsheets (VL/HCC 2021)</span>
-          <p>Jack Williams and Andrew D. Gordon</br>
-            <a target="_blank" href="https://ieeexplore.ieee.org/document/9576272">IEEE</a>
-          </p>
-                
-          <span class="font-weight-bold">LinkingPark: An Integrated Approach for Semantic Table Interpretation (SemTab 2020)</span>
-          <p>Shuang Chen, Alperen Karaoglu, Carina Negreanu, Tingting Ma, Jin-Ge Yao, Jack Williams, Andy Gordon, and Chin-Yew Lin</br>
-            <a target="_blank" href="http://ceur-ws.org/Vol-2775/paper7.pdf">PDF</a>
-          </p>
-          
-          <span class="font-weight-bold">Understanding and Inferring Units in Spreadsheets (VL/HCC 2020)</span>
-          <p>Jack Williams, Carina Negreanu, Andrew D. Gordon, and Advait Sarkar</br>
-            <a target="_blank" href="https://ieeexplore.ieee.org/document/9127254">IEEE</a>
-          </p>
-          
-          <span class="font-weight-bold">Higher-Order Spreadsheets with Spilled Arrays (ESOP 2020)</span>
-          <p>Jack Williams, Nima Joharizadeh, Andrew D. Gordon, and Advait Sarkar</br>
-            <a target="_blank" href="https://link.springer.com/chapter/10.1007%2F978-3-030-44914-8_27">Springer</a>,
-            <a target="_blank" href="papers/extended_gridlets_esop.pdf">Extended Version</a>
-          </p>
+        <h3>2024</h3>
+        <article>
+          <h4><a href="https://doi.org/10.1145/3654777.3676345">Improving Steering and Verification in AI-Assisted Data Analysis with Interactive Task Decomposition</a></h4>
+          <p>Majeed Kazemitabaar, Jack Williams, Ian Drosos, Tovi Grossman, Austin Z. Henley, Carina Negreanu, Advait Sarkar</p>
+          <footer>UIST 2024 <a href="https://arxiv.org/pdf/2407.02651">arXiv PDF</a></footer>
+        </article>
 
-          <span class="font-weight-bold">Gridlets: Reusing Spreadsheet Grids (CHI EA 2020)</span>
-          <p>
-            Nima Joharizadeh, Advait Sarkar, Jack Williams, and Andy Gordon</br>
-            <a target="_blank" href="https://dl.acm.org/doi/abs/10.1145/3334480.3382806">ACM</a>,
-            <a target="_blank" href="https://www.microsoft.com/en-us/research/uploads/prod/2020/04/joharizadeh_2020_gridlets.pdf">PDF</a>
-          </p>
+        <article>
+          <h4><a href="https://arxiv.org/abs/2402.11734">Solving Data-centric Tasks using Large Language Models</a></h4>
+          <p>Shraddha Barke, Christian Poelitz, Carina Suzana Negreanu, Benjamin Zorn, José Cambronero, Andrew D Gordon, Vu Le, Elnaz Nouri, Nadia Polikarpova, Advait Sarkar, Brian Slininger, Neil Toronto, Jack Williams</p>
+          <footer>NAACL Findings 2024 <a href="https://arxiv.org/pdf/2402.11734">arXiv PDF</a></footer>
+        </article>
 
-          <span class="font-weight-bold">Spreadsheet Use and Programming Experience: an Exploratory Survey (CHI EA 2020)</span>
-          <p>
-            Advait Sarkar, Judith W. Borghouts, Anusha Iyer, Sneha Khullar, Christian Canton, Felienne Hermans, Andy Gordon, Jack Williams</br>
-            <a target="_blank" href="https://dl.acm.org/doi/abs/10.1145/3334480.3382807">ACM</a>,
-            <a target="_blank" href="https://www.microsoft.com/en-us/research/uploads/prod/2020/04/sarkar_2020_spreadsheet_experience.pdf">PDF</a>
-          </p>
+        <h3>2023</h3>
+        <article>
+          <h4><a href="https://arxiv.org/abs/2312.16633">Participatory prompting: a user-centric research method for eliciting AI assistance opportunities in knowledge workflows</a></h4>
+          <p>Advait Sarkar, Ian Drosos, Rob Deline, Andrew D. Gordon, Carina Negreanu, Sean Rintel, Jack Williams, and Benjamin Zorn</p>
+          <footer>arXiv 2023 <a href="https://arxiv.org/pdf/2312.16633">PDF</a></footer>
+        </article>
 
-          <span class="font-weight-bold">Design and Evaluation of Contracts for Gradual Typing (PhD Thesis, University of Edinburgh, 2019)</span>
-          <p>
-            <a target="_blank" href="https://hdl.handle.net/1842/36669">ERA</a>,
-            <a target="_blank" href="papers/thesis.pdf">PDF</a>
-          </p>
+        <article>
+          <h4><a href="https://arxiv.org/abs/2310.01297">Co-audit: tools to help humans double-check AI-generated content</a></h4>
+          <p>Andrew D. Gordon, Carina Negreanu, José Cambronero, Rasika Chakravarthy, Ian Drosos, Hao Fang, Bhaskar Mitra, Hannah Richardson, Advait Sarkar, Stephanie Simmons, Jack Williams, and Ben Zorn</p>
+          <footer>arXiv 2023 <a href="https://arxiv.org/pdf/2310.01297">PDF</a></footer>
+        </article>
 
-          <span class="font-weight-bold">The Root Cause of Blame: Contracts for Intersection and Union Types (OOPSLA 2018)</span>
-          <p>Jack Williams,
-            <a class="plain-link" target="_blank" href="https://jgbm.github.io">
-              J. Garrett Morris</a>,
-            and
-            <a class="plain-link" target="_blank"
-               href="https://homepages.inf.ed.ac.uk/wadler">Philip
-              Wadler</a></br>
-            <a target="_blank" href="https://doi.org/10.1145/3276504">ACM</a>,
-            <a target="_blank" href="papers/oopsla-root-cause-of-blame.pdf">PDF</a>
-          </p>
+        <article>
+          <h4><a href="https://www.microsoft.com/en-us/research/publication/coldeco-an-end-user-spreadsheet-inspection-tool-for-ai-generated-code/">ColDeco: An End User Spreadsheet Inspection Tool for AI-Generated Code</a></h4>
+          <p>Kasra Ferdowsi, Jack Williams, Ian Drosos, Andrew D. Gordon, Carina Negreanu, Nadia Polikarpova, Advait Sarkar, and Ben Zorn</p>
+          <footer>VL/HCC 2023</footer>
+        </article>
 
-          <span class="font-weight-bold" id="pub-mixed-messages">Mixed Messages: Measuring Conformance and Non-Interference in TypeScript (ECOOP 2017)</span>
-          <p>
-            Jack Williams,
-            <a class="plain-link" target="_blank" href="https://jgbm.github.io">
-              J. Garrett Morris</a>,
-            <a class="plain-link" target="_blank"
-               href="https://homepages.inf.ed.ac.uk/wadler">Philip
-              Wadler</a>,
-            and Jakub Zalewski</br>
-            <a target="_blank" href="http://drops.dagstuhl.de/opus/volltexte/2017/7264/pdf/LIPIcs-ECOOP-2017-28.pdf">LIPIcs</a>,
-            <a target="_blank" href="papers/ecoop-mixed-messages.pdf">PDF</a>
-          </p>          
-        </div>
-      </div>
-    </div>
+        <article>
+          <h4><a href="https://www.microsoft.com/en-us/research/publication/fxd-a-functional-debugger-for-dysfunctional-spreadsheets/">FxD: a functional debugger for dysfunctional spreadsheets</a></h4>
+          <p>Ian Drosos, Nicholas Wilson, Andrew D. Gordon, Sruti Srinivasa Ragavan, and Jack Williams</p>
+          <footer>VL/HCC 2023, Honorable Mention</footer>
+        </article>
+
+        <article>
+          <h4><a href="https://doi.org/10.1145/3544548.3580817">"What It Wants Me To Say": Bridging the Abstraction Gap Between End-User Programmers and Code-Generating Large Language Models</a></h4>
+          <p>Michael Xieyang Liu, Advait Sarkar, Carina Negreanu, Ben Zorn, Jack Williams, Neil Toronto, and Andrew D. Gordon</p>
+          <footer>CHI 2023, Honorable Mention <a href="https://arxiv.org/pdf/2304.06597">arXiv PDF</a></footer>
+        </article>
+
+        <h3>2022</h3>
+        <article>
+          <h4><a href="https://doi.org/10.1016/j.cola.2022.101155">Where-Provenance for Bidirectional Editing in Spreadsheets</a></h4>
+          <p>Jack Williams and Andrew D. Gordon</p>
+          <footer>COLA 2022, VL/HCC special issue</footer>
+        </article>
+
+        <article>
+          <h4><a href="https://doi.org/10.1109/VL/HCC53370.2022.9833131">End-user encounters with lambda abstraction in spreadsheets: Apollo's bow or Achilles' heel?</a></h4>
+          <p>Advait Sarkar, Sruti Srinivasa Ragavan, Jack Williams, and Andrew D. Gordon</p>
+          <footer>VL/HCC 2022</footer>
+        </article>
+
+        <article>
+          <h4><a href="https://doi.org/10.1016/j.websem.2022.100733">LinkingPark: An automatic semantic table interpretation system</a></h4>
+          <p>Shuang Chen, Alperen Karaoglu, Carina Negreanu, Tingting Ma, Jin-Ge Yao, Jack Williams, Feng Jiang, Andy Gordon, and Chin-Yew Lin</p>
+          <footer>Journal of Web Semantics 2022</footer>
+        </article>
+
+        <article>
+          <h4><a href="https://doi.org/10.1145/3487553.3524923">Rows from Many Sources: Enriching row completions from Wikidata with a pre-trained Language Model</a></h4>
+          <p>Carina Negreanu, Alperen Karaoglu, Jack Williams, Shuang Chen, Daniel Fabian, Andrew Gordon, and Chin-Yew Lin</p>
+          <footer>TheWebConf 2022 <a href="https://arxiv.org/pdf/2204.07014">arXiv PDF</a></footer>
+        </article>
+
+        <h3>2021</h3>
+        <article>
+          <h4><a href="https://ieeexplore.ieee.org/document/9576272">Where-Provenance for Bidirectional Editing in Spreadsheets</a></h4>
+          <p>Jack Williams and Andrew D. Gordon</p>
+          <footer>VL/HCC 2021</footer>
+        </article>
+
+        <h3>2020</h3>
+        <article>
+          <h4><a href="http://ceur-ws.org/Vol-2775/paper7.pdf">LinkingPark: An Integrated Approach for Semantic Table Interpretation</a></h4>
+          <p>Shuang Chen, Alperen Karaoglu, Carina Negreanu, Tingting Ma, Jin-Ge Yao, Jack Williams, Andy Gordon, and Chin-Yew Lin</p>
+          <footer>SemTab 2020 <a href="http://ceur-ws.org/Vol-2775/paper7.pdf">PDF</a></footer>
+        </article>
+
+        <article>
+          <h4><a href="https://ieeexplore.ieee.org/document/9127254">Understanding and Inferring Units in Spreadsheets</a></h4>
+          <p>Jack Williams, Carina Negreanu, Andrew D. Gordon, and Advait Sarkar</p>
+          <footer>VL/HCC 2020</footer>
+        </article>
+
+        <article>
+          <h4><a href="https://link.springer.com/chapter/10.1007%2F978-3-030-44914-8_27">Higher-Order Spreadsheets with Spilled Arrays</a></h4>
+          <p>Jack Williams, Nima Joharizadeh, Andrew D. Gordon, and Advait Sarkar</p>
+          <footer>ESOP 2020 <a href="papers/extended_gridlets_esop.pdf">Extended Version</a></footer>
+        </article>
+
+        <article>
+          <h4><a href="https://dl.acm.org/doi/abs/10.1145/3334480.3382806">Gridlets: Reusing Spreadsheet Grids</a></h4>
+          <p>Nima Joharizadeh, Advait Sarkar, Jack Williams, and Andy Gordon</p>
+          <footer>CHI EA 2020 <a href="https://www.microsoft.com/en-us/research/uploads/prod/2020/04/joharizadeh_2020_gridlets.pdf">PDF</a></footer>
+        </article>
+
+        <article>
+          <h4><a href="https://dl.acm.org/doi/abs/10.1145/3334480.3382807">Spreadsheet Use and Programming Experience: an Exploratory Survey</a></h4>
+          <p>Advait Sarkar, Judith W. Borghouts, Anusha Iyer, Sneha Khullar, Christian Canton, Felienne Hermans, Andy Gordon, Jack Williams</p>
+          <footer>CHI EA 2020 <a href="https://www.microsoft.com/en-us/research/uploads/prod/2020/04/sarkar_2020_spreadsheet_experience.pdf">PDF</a></footer>
+        </article>
+
+        <h3>2019</h3>
+        <article>
+          <h4><a href="https://hdl.handle.net/1842/36669">Design and Evaluation of Contracts for Gradual Typing</a></h4>
+          <footer>PhD Thesis, University of Edinburgh, 2019 <a href="papers/thesis.pdf">PDF</a></footer>
+        </article>
+
+        <h3>2018</h3>
+        <article>
+          <h4><a href="https://doi.org/10.1145/3276504">The Root Cause of Blame: Contracts for Intersection and Union Types</a></h4>
+          <p>Jack Williams, J. Garrett Morris, and Philip Wadler</p>
+          <footer>OOPSLA 2018 <a href="papers/oopsla-root-cause-of-blame.pdf">PDF</a></footer>
+        </article>
+
+        <h3>2017</h3>
+        <article id="pub-mixed-messages">
+          <h4><a href="http://drops.dagstuhl.de/opus/volltexte/2017/7264/pdf/LIPIcs-ECOOP-2017-28.pdf">Mixed Messages: Measuring Conformance and Non-Interference in TypeScript</a></h4>
+          <p>Jack Williams, J. Garrett Morris, Philip Wadler, and Jakub Zalewski</p>
+          <footer>ECOOP 2017 <a href="papers/ecoop-mixed-messages.pdf">PDF</a></footer>
+        </article>
+
+      </section>
+    </main>
   </body>
 </html>
