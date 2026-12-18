@@ -1,4 +1,9 @@
+h1, h2, h3 {
+    font-family: "Source Serif 4", Georgia, serif;
+}
+
 body {
+    font-family: "Source Sans 3", system-ui, sans-serif;
     background: #F5F7FA;
     color: #253342;
 }
